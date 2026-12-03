@@ -16,6 +16,9 @@
     const value = Number(margin.value);
     result.textContent = Number.isFinite(value) && value > 0 ? Math.ceil(Number(cost.value) / value).toLocaleString('ru-RU') : '—';
   }
+  const order = document.querySelector('.calc-order');
+  const syncOrder = () => { order.dataset.context = cost.selectedOptions[0].textContent; };
+  cost.addEventListener('change', syncOrder); syncOrder();
   cost.addEventListener('change', calculate); margin.addEventListener('input', calculate); calculate();
   const months = [
     { title: 'Актуализация услуг и цен', tasks: [['Обновить каталог до 15 позиций',4],['Согласовать новый баннер',2],['Исправить график',1],['Ответить на 5 отзывов',1]] },
