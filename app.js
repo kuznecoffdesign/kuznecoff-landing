@@ -28,7 +28,7 @@
   function setMonth(index) {
     const month = months[index]; document.querySelector('#month-title').textContent = month.title;
     const target = document.querySelector('#month-tasks'); target.replaceChildren();
-    for (const [name, units] of month.tasks) { const row = document.createElement('div'); row.className = 'month-task'; const icon = document.createElement('i'); icon.innerHTML = '<svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>'; const label = document.createElement('b'); label.textContent = name; const amount = document.createElement('span'); amount.textContent = units + ' ед.'; row.append(icon, label, amount); target.append(row); }
+    for (const [name, units] of month.tasks) { const row = document.createElement('div'); row.className = 'month-task'; const icon = document.createElement('i'); icon.innerHTML = '<svg class="icon" aria-hidden="true"><use href="assets/icons.svg?v=4#check"></use></svg>'; const label = document.createElement('b'); label.textContent = name; const amount = document.createElement('span'); amount.textContent = units + ' ед.'; row.append(icon, label, amount); target.append(row); }
     document.querySelectorAll('[data-month]').forEach(b => { const active = Number(b.dataset.month) === index; b.classList.toggle('active', active); b.setAttribute('aria-pressed', String(active)); });
   }
   document.querySelectorAll('[data-month]').forEach(b => b.addEventListener('click', () => setMonth(Number(b.dataset.month)))); setMonth(0);
