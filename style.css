@@ -93,3 +93,6 @@
 .web-stage{background:#f0ebf7}
 .web-stage .stage-label{background:#fff;color:#3b344a;border:1px solid #e4ddee}
 @media(max-width:760px){.hero-art img{object-fit:contain}}
+
+.hero-art{background:#e8e1f4}
+.hero-art img{object-fit:contain}
