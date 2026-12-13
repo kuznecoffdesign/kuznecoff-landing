@@ -98,3 +98,8 @@
 
 .hero-art{background:#e8e1f4}
 .hero-art img{object-fit:contain}
+
+/* First-screen offer, concept and package comparison */
+.offer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.demo-request{font-size:14px;color:#4d435d}
+@media(max-width:760px){.offer-grid{grid-template-columns:1fr}}
